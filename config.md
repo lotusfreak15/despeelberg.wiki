@@ -1,0 +1,1 @@
+# Bewerken van de website met het configuratiebestand
